@@ -52,6 +52,7 @@ Tabs, by name (look up their ids with the read in step 2 of Every run; never tru
 2. **Locate and read the doc once** (Finding the tracker, then `read` the project) for every tab's id and body id.  Then read the Guide tab whole.  It is short, and it holds the Next IDs line you need for any new item and the user's time zone.
 3. **Read only what the request needs.**  Use `search` on a tab's body or a `view` with `parentId` on one table.  Never read every tab to answer one question.  The exceptions are a review and a dashboard refresh, which read Items, Risks and dependencies, and People in full.
 4. **Do the work** (below), then **log it** and **echo it**.
+5. **Check the Dashboard after every write.**  After any change to a tab other than the Dashboard itself (Items, Risks and dependencies, People or a person's sub-tab, Decisions, Matrix, Inbox), check whether the change touches anything the Dashboard shows: an item entering or leaving Due soon (a due date set, moved or cleared, or an item closed, archived, paused or dropped), a status moving into or out of Blocked or Waiting, a risk opened or closed, a dependency added, Met or Broken, or a Next 1:1 date changed.  If it does, regenerate the Dashboard in the same run (see Dashboard).  If it doesn't, leave the Dashboard alone.  Don't announce the check; mention the refresh in one line only when you did one.
 
 ## Understanding an update
 
@@ -148,7 +149,7 @@ Propose fixes; apply only the ones the user agrees to.  Then update Guide's Last
 
 ## Dashboard
 
-Refresh it after a review, on request ("refresh my tracker dashboard"), or when you've changed anything that appears on it.  Rebuild each of its three tables from the source tabs; don't patch them row by row.  Due soon = due in the next 14 days or overdue, soonest first.  Watch list = Blocked or Waiting items, open risks, unmet dependencies.  Upcoming 1:1s = the People table's Next 1:1 dates, soonest first.  Update the "Last refreshed" date chip in the byline.
+Refresh it after a review, on request ("refresh my tracker dashboard" or "regenerate the dashboard"), or whenever step 5 of Every run finds that a write changed anything it shows.  That check runs after every write, so the Dashboard is never left stale at the end of a run.  Rebuild each of its three tables from the source tabs; don't patch them row by row.  Due soon = due in the next 14 days or overdue, soonest first.  Watch list = Blocked or Waiting items, open risks, unmet dependencies.  Upcoming 1:1s = the People table's Next 1:1 dates, soonest first.  Update the "Last refreshed" date chip in the byline.
 
 ## Log
 
